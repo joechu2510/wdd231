@@ -81,3 +81,27 @@
     gap: 2rem;
   }
 }
+
+@media screen and (min-width: 1025px) {
+  .stats-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .discover-grid {  
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "place-1 place-1 place-2 place-3"
+      "place-4 place-5 place-6 place-6"
+      "place-7 place-7 place-8 place-8";
+    gap: 1.5rem;
+  }
+
+  .discover-card img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+  }
+
+  .discover-card figure:hover img {
+    transform: scale(1.06);
+    filter: brightness(1.05);
+  }
+}

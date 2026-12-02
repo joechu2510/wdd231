@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa Anita Chamber of Commerce - Discover Page</title>
+    <meta
+        name="description"
+        content="Explore Santa Anita's commercial hubs, parks, logistics centers, and demographics with the Santa Anita Chamber of Commerce."
+    >
+    <meta name="author" content="Joe Chu">
+
+    <link rel="icon" href="favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <meta
+        property="og:title"
+        content="Santa Anita Chamber of Commerce Discover Page"
+    >
+    <meta
+        property="og:description"
+        content="Explore Santa Anita's key commercial hubs, community parks, and local demographics."
+    >
+    <meta
+        property="og:image"
+        content="https://joechu2510.github.io/wdd231/chamber/images/hero.webp"
+    >
+    <meta
+        property="og:url"
+        content="https://joechu2510.github.io/wdd231/chamber/discover.html"
+    >
+    <meta property="og:type" content="website">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/discover.mjs"></script>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img
+            src="images/logo.webp"
+            alt="Santa Anita Chamber Logo"
+            class="logo"
+            >
+            <span class="chamber-title">Santa Anita Chamber of Commerce</span>
+        </div>
+        <button id="menu" aria-label="Open Navigation Menu"></button>
+        <nav>
+            <ul class="navigation">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="join.html">Join</a></li>
+            <li><a href="discover.html" class="active">Discover</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="discover-main">
+        <section class="discover-intro" aria-labelledby="discover-heading">
+            <h1 id="discover-heading">Points of Interest Across Lima & Beyond</h1>
+            <p>
+                Located in East Lima, Santa Anita is one of metropolitan Lima's fastest-growing commercial, industrial, and residential districts, home to over 220,000 residents and major regional trade corridors.
+            </p>
+            <div class="visit-banner" role="status" aria-live="polite">
+                <p id="visit-message"></p>
+                <button
+                    id="close-visit-banner"
+                    type="button"
+                    aria-label="Dismiss visitor message"
+                >
+                    &times;
+                </button>
+            </div>
+        </section>
+
+        <section class="demographics-strip" aria-labelledby="demographics-heading">
+            <h2 id="demographics-heading">District Snapshot</h2>
+            <ul class="stats-list">
+                <li>
+                    <strong>220,000+</strong>
+                    <span>Residents in East Lima</span>
+                </li>
+                <li>
+                    <strong>3 Major Arteries</strong>
+                    <span>Carretera Central, Evitamiento &amp; Colectora</span>
+                </li>
+                <li>
+                    <strong>Wholesale &amp; Retail Hub</strong>
+                    <span>Regional logistics, malls &amp; local SMEs</span>
+                </li>
+                <li>
+                    <strong>Active Community</strong>
+                    <span>Parks, sports complexes &amp; family districts</span>
+                </li>
+            </ul>
+        </section>
+
+        <section class="discover-gallery-section" aria-labelledby="places-heading">
+            <h2 id="places-heading">Points of Interest in Santa Anita</h2>
+            <div id="discover-grid" class="discover-grid"></div>
+        </section>
+
+        <dialog id="place-dialog" class="place-dialog">
+            <div class="dialog-content">
+                <div class="dialog-header">
+                    <h2 id="dialog-title"></h2>
+                    <button id="close-dialog" type="button" aria-label="Close modal">&times;</button>
+                </div>
+                <img id="dialog-image" src="" alt="" width="300" height="200">
+                <p id="dialog-address" class="dialog-address"></p>
+                <p id="dialog-description"></p>
+                <p id="dialog-highlight" class="dialog-highlight"></p>
+            </div>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <h3>Santa Anita Chamber of Commerce</h3>
+            <p>Av. Los Eucaliptos 456</p>
+            <p>Santa Anita, Lima, Perú</p>
+            <p>info@santaanitacc.pe</p>
+            <p>(01) 555-7890</p>
+        </div>
+        <div class="footer-social">
+            <a href="https://youtube.com" target="_blank" aria-label="YouTube"
+            ><i class="fa-brands fa-youtube"></i
+            ></a>
+            <a href="https://twitter.com" target="_blank" aria-label="Twitter"
+            ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"
+            ><i class="fa-brands fa-linkedin"></i
+            ></a>
+        </div>
+        <div class="footer-dev">
+            <p>WDD231 Class Project</p>
+            <p>Joe Chu</p>
+            <p>
+            &copy; <span id="currentyear"></span> Santa Anita Chamber of Commerce
+            </p>
+            <p id="lastModified">
+            Last Modification: <span id="last-modified-date"></span>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
