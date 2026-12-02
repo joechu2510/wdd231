@@ -87,7 +87,7 @@
     grid-template-columns: repeat(4, 1fr);
   }
 
-  .discover-grid {  
+  .discover-grid {
     grid-template-columns: repeat(4, 1fr);
     grid-template-areas:
       "place-1 place-1 place-2 place-3"
@@ -97,7 +97,9 @@
   }
 
   .discover-card img {
-    transition: transform 0.3s ease, filter 0.3s ease;
+    transition:
+      transform 0.3s ease,
+      filter 0.3s ease;
   }
 
   .discover-card figure:hover img {
