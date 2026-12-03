@@ -1,0 +1,68 @@
+@media (min-width: 640px) {
+    .fundamentals-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .vocab-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .phrases-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .study-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .study-form .form-field.full-width,
+    .study-form .btn-primary {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (min-width: 900px) {
+    #menu {
+        display: none;
+    }
+
+    .navigation {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        border-top: none;
+        padding-top: 0;
+        gap: 0.5rem;
+    }
+
+    .hero-section {
+        grid-template-columns: 1.15fr 1fr;
+        align-items: center;
+        padding: 1.5rem;
+        gap: 1.75rem;
+    }
+
+    .home-dashboard {
+        grid-template-columns: 1.6fr 1fr;
+        align-items: start;
+        gap: 1.5rem;
+    }
+
+    .vocab-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .site-footer {
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        text-align: left;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+
+    .footer-dev {
+        text-align: right;
+    }
+}

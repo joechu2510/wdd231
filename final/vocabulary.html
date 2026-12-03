@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocabulary | Mandarin Chinese Study Hub</title>
+    <meta name="description" content="Filter beginner Mandarin Chinese vocabulary by category, mark learned words, and view usage examples in a modal.">
+    <meta name="author" content="Joe Chu">
+
+    <meta property="og:title" content="Mandarin Vocabulary Explorer">
+    <meta property="og:description" content="Browse 20 essential Mandarin words and phrases with Hanzi, Pinyin, tones, and saved progress.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://joechu2510.github.io/wdd231/final/vocabulary.html">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script type="module" src="scripts/navigation.mjs"></script>
+    <script type="module" src="scripts/date.mjs"></script>
+    <script type="module" src="scripts/vocabulary.mjs"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-link">
+                <img src="images/logo.svg" alt="Mandarin Chinese Study Hub logo" class="brand-logo" width="40" height="40">
+                <span class="brand-name">Mandarin Chinese Study Hub</span>
+            </a>
+            <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="vocabulary.html" class="active" aria-current="page">Vocabulary</a>
+                <a href="practice.html">Practice</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section aria-labelledby="vocab-heading">
+            <h1 id="vocab-heading">Beginner Mandarin Vocabulary</h1>
+            <p class="hero-subtitle">Filter words by topic, mark items you have learned, and select any card to read an example sentence and tone tip.</p>
+
+            <div class="filter-bar" role="group" aria-label="Filter vocabulary by category">
+                <button type="button" class="filter-btn active" data-category="All" aria-pressed="true">All (20)</button>
+                <button type="button" class="filter-btn" data-category="Greetings" aria-pressed="false">Greetings</button>
+                <button type="button" class="filter-btn" data-category="Daily Life" aria-pressed="false">Daily Life</button>
+                <button type="button" class="filter-btn" data-category="Food & Drink" aria-pressed="false">Food &amp; Drink</button>
+                <button type="button" class="filter-btn" data-category="Numbers & Time" aria-pressed="false">Numbers &amp; Time</button>
+                <button type="button" class="filter-btn" data-category="Study & Basics" aria-pressed="false">Study &amp; Basics</button>
+                <button type="button" class="filter-btn" data-category="Learned" aria-pressed="false">Learned Only</button>
+            </div>
+
+            <div id="vocab-grid" class="vocab-grid" aria-live="polite">
+                <p>Loading vocabulary...</p>
+            </div>
+        </section>
+
+        <dialog id="vocab-dialog" class="study-dialog" aria-labelledby="dialog-hanzi">
+            <div class="dialog-body">
+                <div class="dialog-header">
+                    <div>
+                        <h2 id="dialog-hanzi" class="hanzi" lang="zh-Hans"></h2>
+                        <p id="dialog-pinyin" class="pinyin"></p>
+                    </div>
+                    <button type="button" class="dialog-close" id="close-vocab-dialog" aria-label="Close word details">&times;</button>
+                </div>
+                <p id="dialog-meaning" class="vocab-meaning"></p>
+                <p id="dialog-tones" class="vocab-tones"></p>
+                <p id="dialog-example"></p>
+                <p id="dialog-note" class="dialog-note"></p>
+            </div>
+        </dialog>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <h3>Mandarin Chinese Study Hub</h3>
+            <p>Beginner Mandarin Chinese Fundamentals &amp; Practice</p>
+            <p>Lima, Peru</p>
+            <p><a href="attributions.html">Attributions</a></p>
+        </div>
+
+        <div class="footer-social" aria-label="Social media links">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <div class="footer-dev">
+            <p>WDD 231 Final Project</p>
+            <p>Joe Chu</p>
+            <p>&copy; <span id="currentyear">2026</span> Mandarin Chinese Study Hub</p>
+            <p id="lastModified">Last Modification: <span id="last-modified-date"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submission Received | Mandarin Chinese Study Hub</title>
+    <meta name="description" content="Confirmation page displaying submitted Mandarin study notes and practice details.">
+    <meta name="author" content="Joe Chu">
+
+    <meta property="og:title" content="Study Note Submitted — Mandarin Chinese Study Hub">
+    <meta property="og:description" content="Review your submitted Mandarin study note and practice details.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://joechu2510.github.io/wdd231/final/thankyou.html">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script type="module" src="scripts/navigation.mjs"></script>
+    <script type="module" src="scripts/date.mjs"></script>
+    <script type="module" src="scripts/form.mjs"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-link">
+                <img src="images/logo.svg" alt="Mandarin Chinese Study Hub logo" class="brand-logo" width="40" height="40">
+                <span class="brand-name">Mandarin Chinese Study Hub</span>
+            </a>
+            <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="vocabulary.html">Vocabulary</a>
+                <a href="practice.html">Practice</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section class="panel-card" aria-labelledby="thankyou-heading">
+            <h1 id="thankyou-heading">Study Note Received</h1>
+            <p>Thank you for practicing your Mandarin Chinese. Here is a summary of what you submitted:</p>
+            <div id="submission-summary"></div>
+            <p><a href="practice.html" class="btn-secondary">Back to Practice</a></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <h3>Mandarin Chinese Study Hub</h3>
+            <p>Beginner Mandarin Chinese Fundamentals &amp; Practice</p>
+            <p>Lima, Peru</p>
+            <p><a href="attributions.html">Attributions</a></p>
+        </div>
+
+        <div class="footer-social" aria-label="Social media links">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <div class="footer-dev">
+            <p>WDD 231 Final Project</p>
+            <p>Joe Chu</p>
+            <p>&copy; <span id="currentyear">2026</span> Mandarin Chinese Study Hub</p>
+            <p id="lastModified">Last Modification: <span id="last-modified-date"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice | Mandarin Chinese Study Hub</title>
+    <meta name="description" content="Practice everyday Mandarin Chinese conversation phrases and submit a study note or practice question.">
+    <meta name="author" content="Joe Chu">
+
+    <meta property="og:title" content="Mandarin Practice &amp; Study Inquiry">
+    <meta property="og:description" content="Review practical conversation phrases and send your study questions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://joechu2510.github.io/wdd231/final/practice.html">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script type="module" src="scripts/navigation.mjs"></script>
+    <script type="module" src="scripts/date.mjs"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-link">
+                <img src="images/logo.svg" alt="Mandarin Chinese Study Hub logo" class="brand-logo" width="40" height="40">
+                <span class="brand-name">Mandarin Chinese Study Hub</span>
+            </a>
+            <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="vocabulary.html">Vocabulary</a>
+                <a href="practice.html" class="active" aria-current="page">Practice</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section aria-labelledby="phrases-heading">
+            <h1 id="phrases-heading">Everyday Conversation Phrases</h1>
+            <p class="hero-subtitle">Read these common beginner phrases aloud and notice how they fit real-life introductions, orders, and study sessions.</p>
+
+            <div class="phrases-list">
+                <article class="phrase-item">
+                    <p class="hanzi" lang="zh-Hans">很高兴认识你。</p>
+                    <p class="pinyin">Hěn gāoxìng rènshi nǐ.</p>
+                    <p><strong>Meaning:</strong> Nice to meet you.</p>
+                    <p class="vocab-tones">Great right after saying 你好 (nǐ hǎo) when meeting someone new.</p>
+                </article>
+
+                <article class="phrase-item">
+                    <p class="hanzi" lang="zh-Hans">请再说一遍，好吗？</p>
+                    <p class="pinyin">Qǐng zài shuō yí biàn, hǎo ma?</p>
+                    <p><strong>Meaning:</strong> Please say that again, okay?</p>
+                    <p class="vocab-tones">Helpful polite phrase when listening to native speed speech.</p>
+                </article>
+
+                <article class="phrase-item">
+                    <p class="hanzi" lang="zh-Hans">这个怎么说？</p>
+                    <p class="pinyin">Zhège zěnme shuō?</p>
+                    <p><strong>Meaning:</strong> How do you say this?</p>
+                    <p class="vocab-tones">Point to an object or word and ask how to express it in Mandarin.</p>
+                </article>
+
+                <article class="phrase-item">
+                    <p class="hanzi" lang="zh-Hans">我还在学中文。</p>
+                    <p class="pinyin">Wǒ hái zài xué Zhōngwén.</p>
+                    <p><strong>Meaning:</strong> I am still learning Chinese.</p>
+                    <p class="vocab-tones">Sets friendly expectations early in a conversation.</p>
+                </article>
+            </div>
+        </section>
+
+        <section aria-labelledby="inquiry-heading">
+            <h2 id="inquiry-heading">Study Note &amp; Practice Form</h2>
+            <form action="thankyou.html" method="get" class="study-form">
+                <div class="form-field">
+                    <label for="student-name">Your Name</label>
+                    <input type="text" id="student-name" name="name" required placeholder="e.g., Alex">
+                </div>
+
+                <div class="form-field">
+                    <label for="student-email">Email Address</label>
+                    <input type="email" id="student-email" name="email" required placeholder="you@example.com">
+                </div>
+
+                <div class="form-field">
+                    <label for="focus-topic">Practice Focus</label>
+                    <select id="focus-topic" name="topic">
+                        <option value="Tones & Pinyin">Tones &amp; Pinyin</option>
+                        <option value="Greetings & Introductions">Greetings &amp; Introductions</option>
+                        <option value="Daily Life & Food">Daily Life &amp; Food</option>
+                        <option value="Numbers & Time">Numbers &amp; Time</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="weekly-goal">Weekly Study Goal (Minutes 15 - 600)</label>
+                    <input type="number" id="weekly-goal" name="goal" min="15" max="600" value="90">
+                </div>
+
+                <div class="form-field full-width">
+                    <label for="study-notes">Question or Practice Sentence</label>
+                    <textarea id="study-notes" name="notes" rows="4" required placeholder="Share a phrase you practiced or a question about tones, etc..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Submit Study Note</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <h3>Mandarin Chinese Study Hub</h3>
+            <p>Beginner Mandarin Chinese Fundamentals &amp; Practice</p>
+            <p>Lima, Peru</p>
+            <p><a href="attributions.html">Attributions</a></p>
+        </div>
+
+        <div class="footer-social" aria-label="Social media links">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <div class="footer-dev">
+            <p>WDD 231 Final Project</p>
+            <p>Joe Chu</p>
+            <p>&copy; <span id="currentyear">2026</span> Mandarin Chinese Study Hub</p>
+            <p id="lastModified">Last Modification: <span id="last-modified-date"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

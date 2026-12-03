@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Mandarin Chinese Study Hub</title>
+    <meta name="description" content="Beginner-friendly Mandarin Chinese study hub with Pinyin and tone guides, core vocabulary, and local progress tracking.">
+    <meta name="author" content="Joe Chu">
+
+    <meta property="og:title" content="Mandarin Chinese Study Hub — Beginner Guide">
+    <meta property="og:description" content="Learn Mandarin tones, Pinyin, everyday vocabulary, and track your study progress.">
+    <meta property="og:image" content="https://joechu2510.github.io/wdd231/final/images/hero-mandarin.webp">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://joechu2510.github.io/wdd231/final/index.html">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script type="module" src="scripts/navigation.mjs"></script>
+    <script type="module" src="scripts/date.mjs"></script>
+    <script type="module" src="scripts/progress.mjs"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-link">
+                <img src="images/logo.svg" alt="Mandarin Chinese Study Hub logo" class="brand-logo" width="40" height="40">
+                <span class="brand-name">Mandarin Chinese Study Hub</span>
+            </a>
+            <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="vocabulary.html">Vocabulary</a>
+                <a href="practice.html">Practice</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section class="hero-section" aria-labelledby="hero-heading">
+            <div class="hero-media">
+                <img src="images/hero-mandarin.webp" alt="Mandarin Chinese study notes and character practice" width="740" height="561">
+            </div>
+            <div class="hero-content">
+                <h1 id="hero-heading">Welcome to Mandarin Study Hub</h1>
+                <p class="hero-subtitle">Your beginner guide to learning Mandarin Chinese—built from practical teaching experience with clear tones, Pinyin, and everyday words.</p>
+                <a href="vocabulary.html" class="btn-primary">Start Here</a>
+            </div>
+        </section>
+
+        <section class="home-dashboard" aria-label="Fundamentals and Study Progress">
+            <div class="panel-card">
+                <h2>Where Do I Start? — Mandarin Fundamentals</h2>
+                <p>Introductory overview of the site and core learning sections for beginners.</p>
+                <div class="fundamentals-grid">
+                    <article class="mini-card">
+                        <div>
+                            <h3>Pinyin &amp; Tones</h3>
+                            <p class="hanzi" lang="zh-Hans">你好 · 妈麻马骂</p>
+                            <p class="pinyin">nǐ hǎo · mā má mǎ mà</p>
+                            <p>Learn how pitch contours change word meaning in spoken Mandarin.</p>
+                        </div>
+                        <button type="button" class="btn-secondary" data-modal-topic="tones">Tone Guide</button>
+                    </article>
+
+                    <article class="mini-card">
+                        <div>
+                            <h3>Core Vocabulary</h3>
+                            <p class="hanzi" lang="zh-Hans">学习中文</p>
+                            <p class="pinyin">xuéxí Zhōngwén</p>
+                            <p>Explore 20 categorized beginner words and phrases with examples.</p>
+                        </div>
+                        <a href="vocabulary.html" class="btn-secondary">Explore Words</a>
+                    </article>
+                </div>
+            </div>
+
+            <aside class="panel-card" aria-labelledby="progress-heading">
+                <h2 id="progress-heading">Your Study Progress</h2>
+                <p id="progress-status" class="progress-status">Status: 0 / 20 words learned</p>
+                <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" id="progress-bar-track">
+                    <div id="progress-bar-fill" class="progress-fill"></div>
+                </div>
+                <div class="progress-actions">
+                    <a href="vocabulary.html" class="btn-primary">Go to Vocabulary</a>
+                    <button id="reset-progress-btn" type="button" class="btn-secondary">Reset Progress</button>
+                </div>
+            </aside>
+        </section>
+
+        <dialog id="info-dialog" class="study-dialog" aria-labelledby="info-dialog-title">
+            <div class="dialog-body">
+                <div class="dialog-header">
+                    <h2 id="info-dialog-title">Four Mandarin Tones</h2>
+                    <button type="button" class="dialog-close" id="close-info-dialog" aria-label="Close modal">&times;</button>
+                </div>
+                <p id="info-dialog-summary">Mandarin uses four main tones plus a light neutral tone to distinguish meaning.</p>
+                <p id="info-dialog-note" class="dialog-note">1st Tone (high flat): mā <br> 2nd Tone (rising): má <br> 3rd Tone (dipping): mǎ <br> 4th Tone (falling): mà <br> 5th Tone (neutral) : ma</p>
+            </div>
+        </dialog>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <h3>Mandarin Chinese Study Hub</h3>
+            <p>Beginner Mandarin Chinese Fundamentals &amp; Practice</p>
+            <p>Lima, Peru</p>
+            <p><a href="attributions.html">Attributions</a></p>
+        </div>
+
+        <div class="footer-social" aria-label="Social media links">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <div class="footer-dev">
+            <p>WDD 231 Final Project</p>
+            <p>Joe Chu</p>
+            <p>&copy; <span id="currentyear">2026</span> Mandarin Chinese Study Hub</p>
+            <p id="lastModified">Last Modification: <span id="last-modified-date"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attributions | Mandarin Chinese Study Hub</title>
+    <meta name="description" content="Resource attributions and acknowledgments for Mandarin Chinese Study Hub.">
+    <meta name="author" content="Joe Chu">
+
+    <meta property="og:title" content="Attributions — Mandarin Chinese Study Hub">
+    <meta property="og:description" content="Sources and fonts used in the Mandarin Chinese Study Hub project.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://joechu2510.github.io/wdd231/final/attributions.html">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script type="module" src="scripts/navigation.mjs"></script>
+    <script type="module" src="scripts/date.mjs"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-link">
+                <img src="images/logo.svg" alt="Mandarin Chinese Study Hub logo" class="brand-logo" width="40" height="40">
+                <span class="brand-name">Mandarin Chinese Study Hub</span>
+            </a>
+            <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="vocabulary.html">Vocabulary</a>
+                <a href="practice.html">Practice</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section class="panel-card" aria-labelledby="attr-heading">
+            <h1 id="attr-heading">Attributions</h1>
+            <p>Curriculum notes, vocabulary examples, and study tips were authored by Joe Chu based on practical Mandarin teaching experience.</p>
+
+            <h2>External Resources</h2>
+            <ul>
+                <li>
+                    <strong>Hero Image:</strong> Free graphic/photo resource from
+                    <a href="https://www.magnific.com/es/fotos-vectores-gratis/aprender-chino" target="_blank" rel="noopener">Magnific (Aprender Chino)</a>,
+                    optimized for web use in the site header/hero section.
+                </li>
+                <li>
+                    <strong>Typography:</strong> Google Fonts —
+                    <a href="https://fonts.google.com/specimen/Plus+Jakarta+Sans" target="_blank" rel="noopener">Plus Jakarta Sans</a>,
+                    <a href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener">Inter</a>, and
+                    <a href="https://fonts.google.com/specimen/Noto+Sans+SC" target="_blank" rel="noopener">Noto Sans SC</a>.
+                </li>
+                <li>
+                    <strong>Social Icons:</strong> Font Awesome brand icons for Facebook, YouTube, and LinkedIn.
+                </li>
+            </ul>
+
+            <h2>Project-Created Assets</h2>
+            <ul>
+                <li>
+                    <strong>Site Logo &amp; Favicon (<code>logo.svg</code>):</strong> Custom vector mark featuring the character 學 in Deep Crimson (<code>#7A1C1C</code>), Dark Gold (<code>#8A6208</code>), and white created for Mandarin Chinese Study Hub.
+                </li>
+                <li>
+                    <strong>Additional Format Variants (<code>.ico</code>):</strong> Any raster or favicon variants created during testing were derived from the same project branding and converted/optimized for web performance.
+                </li>
+            </ul>
+
+            <p><a href="index.html" class="btn-secondary">Return to Home</a></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-info">
+            <h3>Mandarin Chinese Study Hub</h3>
+            <p>Beginner Mandarin Chinese Fundamentals &amp; Practice</p>
+            <p>Lima, Peru</p>
+            <p><a href="attributions.html">Attributions</a></p>
+        </div>
+
+        <div class="footer-social" aria-label="Social media links">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <div class="footer-dev">
+            <p>WDD 231 Final Project</p>
+            <p>Joe Chu</p>
+            <p>&copy; <span id="currentyear">2026</span> Mandarin Chinese Study Hub</p>
+            <p id="lastModified">Last Modification: <span id="last-modified-date"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,202 @@
+[
+    {
+        "id": "vocab-01",
+        "hanzi": "你好",
+        "pinyin": "nǐ hǎo",
+        "meaning": "Hello",
+        "category": "Greetings",
+        "tones": "3rd + 3rd (pronounced 2nd + 3rd)",
+        "example": "你好，很高兴认识你。(Nǐ hǎo, hěn gāoxìng rènshi nǐ.) — Hello, nice to meet you.",
+        "note": "When two 3rd tones appear together, the first naturally shifts to a rising 2nd tone (ní hǎo)."
+    },
+    {
+        "id": "vocab-02",
+        "hanzi": "谢谢",
+        "pinyin": "xièxie",
+        "meaning": "Thank you",
+        "category": "Greetings",
+        "tones": "4th + neutral",
+        "example": "谢谢你的帮助！(Xièxie nǐ de bāngzhù!) — Thank you for your help!",
+        "note": "The second syllable is light and unstressed (neutral tone)."
+    },
+    {
+        "id": "vocab-03",
+        "hanzi": "不客气",
+        "pinyin": "bú kèqi",
+        "meaning": "You're welcome",
+        "category": "Greetings",
+        "tones": "2nd + 4th + neutral",
+        "example": "没关系，不客气。(Méi guānxi, bú kèqi.) — No problem, you're welcome.",
+        "note": "Notice 不 (bù) changes to 2nd tone (bú) before a 4th-tone syllable."
+    },
+    {
+        "id": "vocab-04",
+        "hanzi": "对不起",
+        "pinyin": "duìbuqǐ",
+        "meaning": "I'm sorry / Excuse me",
+        "category": "Greetings",
+        "tones": "4th + neutral + 3rd",
+        "example": "对不起，我迟到了。(Duìbuqǐ, wǒ chídào le.) — I'm sorry, I'm late.",
+        "note": "Used for sincere apologies; for light excuses, 不好意思 (bù hǎoyìsi) is also common."
+    },
+    {
+        "id": "vocab-05",
+        "hanzi": "再见",
+        "pinyin": "zàijiàn",
+        "meaning": "Goodbye",
+        "category": "Greetings",
+        "tones": "4th + 4th",
+        "example": "明天见，再见！(Míngtiān jiàn, zàijiàn!) — See you tomorrow, goodbye!",
+        "note": "Literally translates to 'see again'."
+    },
+    {
+        "id": "vocab-06",
+        "hanzi": "请问",
+        "pinyin": "qǐngwèn",
+        "meaning": "Excuse me, may I ask...",
+        "category": "Daily Life",
+        "tones": "3rd + 4th",
+        "example": "请问，洗手间在哪里？(Qǐngwèn, xǐshǒujiān zài nǎlǐ?) — Excuse me, where is the restroom?",
+        "note": "Essential polite opener before asking a stranger for directions or help."
+    },
+    {
+        "id": "vocab-07",
+        "hanzi": "多少钱",
+        "pinyin": "duōshao qián",
+        "meaning": "How much does it cost?",
+        "category": "Daily Life",
+        "tones": "1st + neutral + 2nd",
+        "example": "这个多少钱？(Zhège duōshao qián?) — How much is this?",
+        "note": "Point to an item and use 这个 (zhège) + 多少钱 for instant market shopping."
+    },
+    {
+        "id": "vocab-08",
+        "hanzi": "我要这个",
+        "pinyin": "wǒ yào zhège",
+        "meaning": "I want this one",
+        "category": "Daily Life",
+        "tones": "3rd + 4th + 4th + neutral",
+        "example": "我要这个，谢谢。(Wǒ yào zhège, xièxie.) — I would like this one, thank you.",
+        "note": "Very practical when ordering food at night markets or local shops."
+    },
+    {
+        "id": "vocab-09",
+        "hanzi": "水",
+        "pinyin": "shuǐ",
+        "meaning": "Water",
+        "category": "Food & Drink",
+        "tones": "3rd",
+        "example": "请给我一杯水。(Qǐng gěi wǒ yì bēi shuǐ.) — Please give me a glass of water.",
+        "note": "In Taiwan and China, hot or warm water (热水 rè shuǐ) is frequently served."
+    },
+    {
+        "id": "vocab-10",
+        "hanzi": "吃饭",
+        "pinyin": "chīfàn",
+        "meaning": "To eat a meal",
+        "category": "Food & Drink",
+        "tones": "1st + 4th",
+        "example": "你吃饭了吗？(Nǐ chīfàn le ma?) — Have you eaten yet?",
+        "note": "Asking 'Have you eaten?' is a warm, everyday greeting in Chinese culture."
+    },
+    {
+        "id": "vocab-11",
+        "hanzi": "好吃",
+        "pinyin": "hǎochī",
+        "meaning": "Delicious",
+        "category": "Food & Drink",
+        "tones": "3rd + 1st",
+        "example": "这个菜很好吃！(Zhège cài hěn hǎochī!) — This dish is delicious!",
+        "note": "Combine 好 (good) + 吃 (eat). For drinks, use 好喝 (hǎohē)."
+    },
+    {
+        "id": "vocab-12",
+        "hanzi": "茶",
+        "pinyin": "chá",
+        "meaning": "Tea",
+        "category": "Food & Drink",
+        "tones": "2nd",
+        "example": "我喜欢喝乌龙茶。(Wǒ xǐhuan hē wūlóng chá.) — I like drinking oolong tea.",
+        "note": "The English word 'tea' and Spanish 'té' both trace back to dialects of 茶."
+    },
+    {
+        "id": "vocab-13",
+        "hanzi": "一",
+        "pinyin": "yī",
+        "meaning": "One (1)",
+        "category": "Numbers & Time",
+        "tones": "1st (shifts before other tones)",
+        "example": "一个人 (yí gè rén) — One person",
+        "note": "When counting alone, 一 is 1st tone; before 4th tone it shifts to 2nd tone (yí)."
+    },
+    {
+        "id": "vocab-14",
+        "hanzi": "今天",
+        "pinyin": "jīntiān",
+        "meaning": "Today",
+        "category": "Numbers & Time",
+        "tones": "1st + 1st",
+        "example": "今天天气很好。(Jīntiān tiānqì hěn hǎo.) — Today the weather is very nice.",
+        "note": "Time words in Mandarin always appear before the verb (Subject + Time + Verb)."
+    },
+    {
+        "id": "vocab-15",
+        "hanzi": "明天",
+        "pinyin": "míngtiān",
+        "meaning": "Tomorrow",
+        "category": "Numbers & Time",
+        "tones": "2nd + 1st",
+        "example": "我们明天去学习。(Wǒmen míngtiān qù xuéxí.) — We are going to study tomorrow.",
+        "note": "明 combines 日 (sun) and 月 (moon), symbolizing bright light and a new day."
+    },
+    {
+        "id": "vocab-16",
+        "hanzi": "现在",
+        "pinyin": "xiànzài",
+        "meaning": "Now",
+        "category": "Numbers & Time",
+        "tones": "4th + 4th",
+        "example": "现在几点？(Xiànzài jǐ diǎn?) — What time is it now?",
+        "note": "Useful for scheduling study sessions and daily routines."
+    },
+    {
+        "id": "vocab-17",
+        "hanzi": "学习",
+        "pinyin": "xuéxí",
+        "meaning": "To study / To learn",
+        "category": "Study & Basics",
+        "tones": "2nd + 2nd",
+        "example": "我每天学习中文。(Wǒ měitiān xuéxí Zhōngwén.) — I study Chinese every day.",
+        "note": "Both syllables rise cleanly with the 2nd tone."
+    },
+    {
+        "id": "vocab-18",
+        "hanzi": "中文",
+        "pinyin": "Zhōngwén",
+        "meaning": "Chinese language",
+        "category": "Study & Basics",
+        "tones": "1st + 2nd",
+        "example": "我会说一点中文。(Wǒ huì shuō yìdiǎn Zhōngwén.) — I can speak a little Chinese.",
+        "note": "Refers to the Chinese language in general, especially written and spoken Mandarin."
+    },
+    {
+        "id": "vocab-19",
+        "hanzi": "老师",
+        "pinyin": "lǎoshī",
+        "meaning": "Teacher",
+        "category": "Study & Basics",
+        "tones": "3rd + 1st",
+        "example": "老师好！(Lǎoshī hǎo!) — Hello, teacher!",
+        "note": "Used as a respectful title after a surname, e.g., 周老师 (Zhōu lǎoshī)."
+    },
+    {
+        "id": "vocab-20",
+        "hanzi": "没问题",
+        "pinyin": "méi wèntí",
+        "meaning": "No problem",
+        "category": "Study & Basics",
+        "tones": "2nd + 4th + 2nd",
+        "example": "没问题，我可以帮你。(Méi wèntí, wǒ kěyǐ bāng nǐ.) — No problem, I can help you.",
+        "note": "A natural, encouraging response in both study and everyday conversations."
+    }
+]
