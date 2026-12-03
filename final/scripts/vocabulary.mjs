@@ -3,7 +3,7 @@ import { openModal, bindModalDismissEvents } from "./modal.mjs";
 
 const DATA_URL = "data/vocabulary.json";
 const gridEl = document.querySelector("#vocab-grid");
-const filterButtons = document.querySelectorAll(".filter-btn");
+const filterButtons = document.querySelectorAll(".vocab-filter-chip");
 const vocabDialog = document.querySelector("#vocab-dialog");
 const closeVocabBtn = document.querySelector("#close-vocab-dialog");
 
@@ -77,7 +77,7 @@ function renderVocabulary() {
         .map((item) => {
             const isLearned = learnedIds.includes(item.id);
             const learnedLabel = isLearned ? "Learned ✓" : "Mark Learned";
-            const learnedClass = isLearned ? "btn-primary" : "btn-secondary";
+            const learnedClass = isLearned ? "hub-action-primary" : "hub-action-secondary";
 
             return `
                 <article class="vocab-card" data-id="${item.id}">
@@ -93,7 +93,7 @@ function renderVocabulary() {
                         <p class="vocab-tones">Tones: ${item.tones}</p>
                     </div>
                     <div class="vocab-actions">
-                        <button type="button" class="btn-secondary detail-btn" data-id="${item.id}">Details</button>
+                        <button type="button" class="hub-action-secondary detail-btn" data-id="${item.id}">Details</button>
                         <button type="button" class="${learnedClass} learn-btn" data-id="${item.id}" aria-pressed="${isLearned}">${learnedLabel}</button>
                     </div>
                 </article>

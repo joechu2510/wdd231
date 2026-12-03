@@ -16,7 +16,7 @@
     }
 
     .study-form .form-field.full-width,
-    .study-form .btn-primary {
+    .study-form .hub-action-primary {
         grid-column: 1 / -1;
     }
 }

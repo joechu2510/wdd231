@@ -195,6 +195,7 @@ h3 {
     text-decoration: none;
 }
 
+.navigation a.is-current,
 .navigation a.active,
 .navigation a[aria-current="page"] {
     background-color: var(--color-surface);
@@ -252,9 +253,9 @@ section {
     font-size: 1.02rem;
 }
 
-.btn-primary,
-.btn-secondary,
-.filter-btn {
+.hub-action-primary,
+.hub-action-secondary,
+.vocab-filter-chip {
     font-family: var(--font-heading);
     font-weight: 600;
     font-size: 0.95rem;
@@ -268,27 +269,27 @@ section {
     transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
 }
 
-.btn-primary {
+.hub-action-primary {
     background-color: var(--color-primary);
     color: var(--color-surface);
     border: 2px solid var(--color-primary);
 }
 
-.btn-primary:hover,
-.btn-primary:focus-visible {
+.hub-action-primary:hover,
+.hub-action-primary:focus-visible {
     background-color: var(--color-primary-dark);
     border-color: var(--color-primary-dark);
     text-decoration: none;
 }
 
-.btn-secondary {
+.hub-action-secondary {
     background-color: var(--color-surface);
     color: var(--color-primary);
     border: 2px solid var(--color-primary);
 }
 
-.btn-secondary:hover,
-.btn-secondary:focus-visible {
+.hub-action-secondary:hover,
+.hub-action-secondary:focus-visible {
     background-color: var(--color-accent-soft);
     text-decoration: none;
 }
@@ -369,7 +370,7 @@ section {
     margin-bottom: 1.25rem;
 }
 
-.filter-btn {
+.vocab-filter-chip {
     background-color: var(--color-surface);
     color: var(--color-text);
     border: 1.5px solid var(--color-border);
@@ -377,8 +378,8 @@ section {
     font-size: 0.9rem;
 }
 
-.filter-btn[aria-pressed="true"],
-.filter-btn.active {
+.vocab-filter-chip[aria-pressed="true"],
+.vocab-filter-chip.is-selected {
     background-color: var(--color-primary);
     color: var(--color-surface);
     border-color: var(--color-primary);
